@@ -8,6 +8,7 @@ $finder = (new \PhpCsFixer\Finder())
     ->exclude('resources');
 
 return (new \PhpCsFixer\Config())
+    ->setUnsupportedPhpVersionAllowed(true)
     ->setCacheFile('var/cache/.php-cs-fixer.cache')
     ->setFinder($finder)
     ->setRules(['@PER-CS' => true]);

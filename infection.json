@@ -10,7 +10,7 @@
 	},
 	"tmpDir": "var/cache",
 	"phpUnit": {
-		"customPath": "./tools/phpunit"
+		"customPath": "./vendor/bin/phpunit"
 	},
 	"mutators": {
 		"@default": true

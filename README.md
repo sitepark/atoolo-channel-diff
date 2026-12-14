@@ -46,8 +46,6 @@ or a migration between environments.
 
 - PHP >= 8.2 with the `intl` and `json` extensions
 - [Composer](https://getcomposer.org/) 2.x
-- [phive](https://phar.io/) (for the QA tools; only needed for `composer test`
-  and `composer analyse`)
 
 ## Installation
 
@@ -59,10 +57,9 @@ composer install
 
 `atoolo/resource-bundle` is resolved from Packagist like any other dependency.
 
-`composer install` runs a `post-install-cmd` that installs the QA PHAR tools
-(PHPUnit, PHPStan, PHP-CS-Fixer, composer-normalize) into `tools/` via
-[phive](https://phar.io/). phplint is installed as a regular Composer
-dev dependency.
+The QA tools (PHPUnit, PHPStan, PHP-CS-Fixer, phplint, Infection,
+composer-normalize) are regular Composer dev dependencies and end up in
+`vendor/bin/`.
 
 Contributors should enable the shared git hooks (Conventional Commit check)
 once after cloning:
